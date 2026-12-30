@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Compliment Machine</title>
+<style>
+body {
+  background: #ffe6f0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding-top: 80px;
+}
+h1 { color: #d6336c; font-size: 42px; }
+#text {
+  background: white;
+  width: 70%;
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 20px;
+  font-size: 24px;
+  color: #333;
+  min-height: 60px;
+}
+button {
+  background: #ff4d88;
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  font-size: 20px;
+  border-radius: 30px;
+  cursor: pointer;
+}
+button:hover { background: #d6336c; }
+</style>
+</head>
+<body>
+
+<h1>💖 Compliment Machine 💖</h1>
+<p>Press the button and hear something sweet</p>
+
+<div id="text">Are you ready?</div>
+
+<button onclick="newCompliment()">Give Me a Compliment ✨</button>
+
+<script>
+const compliments = [
+  "Your smile can make anyone's day better 😊",
+  "You are much smarter than you think 🧠",
+  "Talking to you always fixes my mood 💬",
+  "You are a really good friend, truly 🤝",
+  "You look great today, for no reason at all ✨",
+  "Your laugh is the best sound in the world 😂",
+  "You do everything with your heart, and that is special ❤️",
+  "The world needs more people like you 🌍"
+];
+
+function newCompliment() {
+  const random = Math.floor(Math.random() * compliments.length);
+  document.getElementById("text").innerText = compliments[random];
+}
+</script>
+
+</body>
+</html>
